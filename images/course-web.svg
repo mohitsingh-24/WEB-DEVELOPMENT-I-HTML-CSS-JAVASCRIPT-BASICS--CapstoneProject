@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Web Development course banner">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#g1)"/>
+  <circle cx="340" cy="45" r="55" fill="#ffffff" opacity="0.12"/>
+  <rect x="55" y="42" width="290" height="136" rx="12" fill="#0f172a" opacity="0.88"/>
+  <circle cx="77" cy="60" r="5" fill="#ef4444"/>
+  <circle cx="94" cy="60" r="5" fill="#f59e0b"/>
+  <circle cx="111" cy="60" r="5" fill="#10b981"/>
+  <text x="200" y="125" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" fill="#38bdf8">&lt;HTML/CSS&gt;</text>
+  <rect x="115" y="144" width="170" height="8" rx="4" fill="#334155"/>
+</svg>

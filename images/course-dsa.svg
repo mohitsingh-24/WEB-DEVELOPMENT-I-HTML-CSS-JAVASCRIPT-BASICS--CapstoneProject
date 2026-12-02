@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Data Structures and Algorithms course banner">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#g4)"/>
+  <line x1="200" y1="55" x2="125" y2="115" stroke="#c4b5fd" stroke-width="4"/>
+  <line x1="200" y1="55" x2="275" y2="115" stroke="#c4b5fd" stroke-width="4"/>
+  <line x1="125" y1="115" x2="85" y2="170" stroke="#c4b5fd" stroke-width="4"/>
+  <line x1="125" y1="115" x2="165" y2="170" stroke="#c4b5fd" stroke-width="4"/>
+  <line x1="275" y1="115" x2="235" y2="170" stroke="#c4b5fd" stroke-width="4"/>
+  <line x1="275" y1="115" x2="315" y2="170" stroke="#c4b5fd" stroke-width="4"/>
+  <circle cx="200" cy="55" r="20" fill="#ffffff"/>
+  <circle cx="125" cy="115" r="18" fill="#ddd6fe"/>
+  <circle cx="275" cy="115" r="18" fill="#ddd6fe"/>
+  <circle cx="85" cy="170" r="14" fill="#a78bfa"/>
+  <circle cx="165" cy="170" r="14" fill="#a78bfa"/>
+  <circle cx="235" cy="170" r="14" fill="#a78bfa"/>
+  <circle cx="315" cy="170" r="14" fill="#a78bfa"/>
+</svg>
